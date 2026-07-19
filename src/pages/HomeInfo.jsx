@@ -16,7 +16,7 @@ const renderContent={
         <h1 className='sm:text-xl sm:leading-snug text-center  py-4 px-8 text-white mx-5 bg-blue-600 rounded-2xl'>
             Hi, I am <span className='font-semibold'>Harshit 👋</span>
             <br />
-             <p className='text-sm p-1'>A <span className='font-semibold'>Software Engineer</span> from Bharat</p>
+             <p className='text-sm p-1'>A <span className='font-semibold'>Software Engineer</span> from India</p>
         </h1>
 
     ),
