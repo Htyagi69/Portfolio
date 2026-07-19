@@ -189,7 +189,7 @@ export const projects = [
         theme: 'btn-back-green',
         name: 'Full Stack ChatApp Clone',
        description: "Built a real-time group chat application where multiple users can join rooms and exchange messages instantly using MERN and WebSockets.",
-        link: 'https://github.com/adrianhajdin/threads',
+        link: 'https://chatapp-8aq4.onrender.com/',
     },
     {
         iconUrl: pricewise,
